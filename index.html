@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body { 
+      font-family: 'Inter', sans-serif; 
+    }
+    .font-heritage { font-family: 'Playfair Display', serif; }
+    
+    /* High-Density Sovereign Gradient Flow */
+    .gradient-bg {
+      background: linear-gradient(180deg, 
+        #1d4ed8 0%,    
+        #1e40af 15%,   
+        #1e3a8a 30%,   
+        #172554 48%,   
+        #0f172a 65%,   
+        #020617 80%,   
+        #05050a 92%,   
+        #000000 100%   
+      );
+    }
+
+    /* Custom Scroll Animation Utility */
+    .scroll-section {
+      opacity: 0;
+      transform: translateY(20px) scale(0.98);
+      transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1), 
+                  transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+      will-change: opacity, transform;
+    }
+
+    .scroll-section.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  </style>
+</head>
+<body class="gradient-bg text-white antialiased min-h-screen w-screen overflow-x-hidden">
+
+  <!-- ==================== 1. HERO SECTION (The Horizon) ==================== -->
+  <section class="scroll-section min-h-screen w-full flex flex-col items-center justify-between pb-20">
+    
+    <!-- TOP FULL-WIDTH PILL NAV BAR -->
+    <div class="w-full max-w-7xl px-4 pt-4">
+      <nav class="bg-slate-950/40 backdrop-blur-md border border-white/10 shadow-lg rounded-full px-8 py-3 flex justify-between items-center">
+        <!-- Logo -->
+        <div class="flex items-center">
+          <span class="font-heritage text-xl md:text-2xl font-bold tracking-tight text-white">
+            Vyomarka
+          </span>
+        </div>
+        <!-- Centered Nav Links -->
+        <div class="hidden md:flex space-x-8 text-xs font-semibold tracking-widest uppercase text-slate-300">
+          <a href="#innovation" class="hover:text-white transition">Innovation</a>
+          <a href="#software" class="hover:text-white transition">Architecture</a>
+          <a href="#blueprint" class="hover:text-white transition">Blueprint</a>
+          <a href="#crew" class="hover:text-white transition">The Crew</a>
+        </div>
+        <!-- Right Action CTAs -->
+        <div class="flex items-center space-x-3">
+          <a href="#join" class="bg-white hover:bg-slate-100 text-slate-950 text-xs font-semibold px-5 py-2.5 rounded-full transition-all text-center">
+            Join the Journey
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- CENTER CONTENT ARCHITECTURE -->
+    <main class="flex-grow flex flex-col items-center justify-center text-center max-w-4xl px-6 mt-16">
+      <!-- Minimalist Orbital Accent Flourish -->
+      <div class="flex items-center justify-center space-x-4 mb-4 opacity-80">
+        <span class="h-[1px] w-12 bg-white/20"></span>
+        <svg class="w-16 h-6 text-white" viewBox="0 0 100 30" fill="none" stroke="currentColor" stroke-width="1.5">
+          <ellipse cx="50" cy="15" rx="30" ry="8" stroke-dasharray="4 2"/>
+          <circle cx="50" cy="15" r="4" fill="currentColor"/>
+        </svg>
+        <span class="h-[1px] w-12 bg-white/20"></span>
+      </div>
+      <p class="text-sky-300 font-bold text-xs md:text-sm tracking-wide mb-6 uppercase">Building the next paradigm of planetary observation</p>
+      <h1 class="font-heritage text-4xl md:text-6xl font-medium tracking-tight text-white leading-[1.15] mb-6">
+        Space intelligence for all from India
+      </h1>
+      
+      <!-- Transparent Hook Status Box -->
+      <div class="bg-slate-950/40 border border-white/10 rounded-2xl p-5 max-w-2xl mx-auto mb-8 text-left backdrop-blur-sm shadow-md">
+        <div class="flex items-center space-x-2 mb-2">
+          <span class="h-2 w-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Mission Status: Incubation & Design Verification</span>
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          We have finalized our technical planning blueprints and are anchoring our core foundational crew. We are looking for believers, deep-tech engineers, and visionaries to launch this journey from ground zero.
+        </p>
+      </div>
+
+      <div class="flex items-center justify-center space-x-4">
+        <a href="#blueprint" class="bg-white hover:bg-slate-100 text-slate-950 text-sm font-medium px-6 py-3 rounded-full shadow-md transition-all">View the Blueprint</a>
+        <a href="#join" class="bg-slate-900/60 hover:bg-slate-900 border border-white/20 text-white text-sm font-medium px-6 py-3 rounded-full shadow-sm transition-all">Explore Open Roles</a>
+      </div>
+    </main>
+
+    <div class="w-full text-center">
+      <span class="text-[10px] tracking-widest text-sky-200 uppercase font-semibold">India builds with Vyomarka</span>
+    </div>
+  </section>
+
+  <!-- ==================== 2. THE INNOVATION PARADIGM (Moving Beyond Legacy Hardware) ==================== -->
+  <section id="innovation" class="scroll-section w-full min-h-[70vh] flex flex-col justify-center items-center px-6 py-24 text-white">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-[11px] uppercase tracking-[0.25em] text-sky-300 font-bold mb-4 inline-block">Advanced Hardware Upgrades</span>
+        <h2 class="font-heritage text-3xl md:text-5xl font-medium tracking-tight leading-tight">
+          Eliminating mechanical failure metrics.
+        </h2>
+        <p class="text-sm text-slate-300 max-w-xl mx-auto mt-4">
+          We do not just plan to launch satellites; we re-engineer hyperspectral payload architecture through solid-state physics.
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-01 // OPTICS</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Slit-Free Modulator Array</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Replaces physical metal entrance slits prone to expansion with low-power (&lt;0.5W) Liquid Crystal Phase Modulators to programmatically eliminate smile distortions.
+          </p>
+        </div>
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-02 // DYNAMICS</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Acoustic-Levitation Cradle</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Suspends the core optics housing via high-frequency ultrasonic standing waves, completely isolating payloads from 100-500 Hz reaction wheel jitter.
+          </p>
+        </div>
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-03 // STRUCTURE</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Metamaterial Waveguide</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Routes split VNIR and SWIR spectral paths through sub-wavelength structures forcing photons onto uniform refractive paths, resisting structural launch stress.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. SOFTWARE & DATA ARCHITECTURE (The Ground-Edge Loop) ==================== -->
+  <section id="software" class="scroll-section w-full min-h-[70vh] flex flex-col justify-center items-center px-6 py-24 text-white">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-[11px] uppercase tracking-[0.25em] text-sky-400 font-bold mb-3 inline-block">Next-Gen Software & AI</span>
+        <h3 class="font-heritage text-3xl md:text-4xl font-medium text-white">Advanced Intelligence Arrays</h3>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-04 // PIPELINE</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Physics-Informed GNNs</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Integrates radiative transfer metrics directly into loss functions, allowing ground pipelines to isolate features occupying less than 10% of a 5m frame.
+          </p>
+        </div>
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-05 // PREPROCESSING</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Continuous Domain Adaptation</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Self-calibrating preprocessing loops monitor planetary calibration points to automatically neutralize atmospheric drift signature variances.
+          </p>
+        </div>
+        <div class="border border-white/10 bg-slate-950/40 p-8 rounded-2xl backdrop-blur-sm shadow-xl">
+          <div class="text-sky-400 font-mono text-[10px] mb-4 uppercase tracking-wider">SOL-06 // EDGE COMPUTE</div>
+          <h4 class="font-heritage text-xl text-white mb-2">Neural Implicit Representations</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Trains parallelized micro-MLPs on the fly to downlink only tiny network weights ($\theta$), slashing processing overhead and thermal load by up to 70%.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. THE STRATEGIC BLUEPRINT (Our Operational Plan) ==================== -->
+  <section id="blueprint" class="scroll-section w-full min-h-[60vh] flex flex-col justify-center items-center px-6 py-24 text-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-[11px] uppercase tracking-[0.25em] text-sky-400 font-bold mb-4 inline-block">The Strategic Roadmap</span>
+        <h3 class="font-heritage text-2xl md:text-4xl font-medium text-white">We are not guessing. We are executing.</h3>
+      </div>
+      
+      <div class="relative border-l border-white/15 ml-4 md:ml-32 space-y-12 text-left">
+        <!-- Phase 1 -->
+        <div class="relative pl-8">
+          <div class="absolute -left-[9px] top-1.5 bg-sky-400 h-4 w-4 rounded-full border-4 border-slate-950"></div>
+          <span class="text-sky-400 font-mono text-[11px] uppercase tracking-wider block mb-1">Phase 1 // Core Architecture Validation (Current)</span>
+          <h4 class="font-heritage text-lg text-white mb-2">Algorithmic Modeling & Sourcing</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Sourcing specialized sub-wavelength metamaterial substrates, verifying acoustic cradle suspension algorithms, and mapping foundational neural implicit layers.
+          </p>
+        </div>
+        <!-- Phase 2 -->
+        <div class="relative pl-8">
+          <div class="absolute -left-[9px] top-1.5 bg-white/30 h-4 w-4 rounded-full border-4 border-slate-950"></div>
+          <span class="text-sky-400 font-mono text-[11px] uppercase tracking-wider block mb-1">Phase 2 // Prototyping & Edge Simulation</span>
+          <h4 class="font-heritage text-lg text-white mb-2">Payload Rig Assembly</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Fabricating solid-state optical modulator arrays, launching high-frequency piezo-acoustic feedback validation matrices, and simulated software stress-testing.
+          </p>
+        </div>
+        <!-- Phase 3 -->
+        <div class="relative pl-8">
+          <div class="absolute -left-[9px] top-1.5 bg-white/30 h-4 w-4 rounded-full border-4 border-slate-950"></div>
+          <span class="text-sky-400 font-mono text-[11px] uppercase tracking-wider block mb-1">Phase 3 // Orbit Deployment & Seeding</span>
+          <h4 class="font-heritage text-lg text-white mb-2">LEO Constellation Initialization</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Launching our primary sovereign smallsat nodes, initializing the neural compression pipeline, and distributing access arrays via the Sutra-Core SDK framework.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. THE CREW (Department Matrix & Roles) ==================== -->
+  <section id="crew" class="scroll-section w-full min-h-[70vh] flex flex-col justify-center items-center px-6 py-24 text-white">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-16">
+        <span class="text-[11px] uppercase tracking-[0.25em] text-sky-400 font-bold mb-4 inline-block">Foundational Structure</span>
+        <h3 class="font-heritage text-2xl md:text-4xl font-medium text-white mb-4">Incubation Organizational Matrix</h3>
+        <p class="text-xs text-slate-300 max-w-xl mx-auto">
+          Every critical technological boundary requires deep specialization. We have divided our early design layout into clear technical units.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Dept HWS -->
+        <div class="border border-white/10 bg-slate-950/50 p-6 rounded-2xl backdrop-blur-sm shadow-lg">
+          <div class="flex justify-between items-center mb-3">
+            <span class="font-mono text-xs text-sky-400 bg-sky-950/80 border border-sky-900 px-2.5 py-1 rounded-md">DEPT-HWS</span>
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Space Segment Hardware</span>
+          </div>
+          <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+            Owns physical solid-state modular hardware optics layers, graphene mask designs, and structural levitation dynamics.
+          </p>
+          <div class="border-t border-white/10 pt-3 text-[11px]">
+            <div class="text-slate-400"><strong class="text-white">Planning Roles:</strong> Principal Payload Architect, Acoustic Dynamics Lead, Materials Specialist.</div>
+          </div>
+        </div>
+
+        <!-- Dept EDG -->
+        <div class="border border-white/10 bg-slate-950/50 p-6 rounded-2xl backdrop-blur-sm shadow-lg">
+          <div class="flex justify-between items-center mb-3">
+            <span class="font-mono text-xs text-sky-400 bg-sky-950/80 border border-sky-900 px-2.5 py-1 rounded-md">DEPT-EDG</span>
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Onboard Edge Compute</span>
+          </div>
+          <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+            Builds on-satellite MLP continuous function training frameworks and thermal mitigation embedded controls.
+          </p>
+          <div class="border-t border-white/10 pt-3 text-[11px]">
+            <div class="text-slate-400"><strong class="text-white">Planning Roles:</strong> Embedded Systems & Edge Architect, Edge ML Firmware Engineer.</div>
+          </div>
+        </div>
+
+        <!-- Dept GDA -->
+        <div class="border border-white/10 bg-slate-950/50 p-6 rounded-2xl backdrop-blur-sm shadow-lg">
+          <div class="flex justify-between items-center mb-3">
+            <span class="font-mono text-xs text-sky-400 bg-sky-950/80 border border-sky-900 px-2.5 py-1 rounded-md">DEPT-GDA</span>
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Ground Segment & AI</span>
+          </div>
+          <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+            Architects physical loss unmixing parameters, cloud infrastructure arrays, and atmospheric tracking drift models.
+          </p>
+          <div class="border-t border-white/10 pt-3 text-[11px]">
+            <div class="text-slate-400"><strong class="text-white">Planning Roles:</strong> Principal Geospatial Scientist, Physics-Informed ML Engineer.</div>
+          </div>
+        </div>
+
+        <!-- Dept GPM -->
+        <div class="border border-white/10 bg-slate-950/50 p-6 rounded-2xl backdrop-blur-sm shadow-lg">
+          <div class="flex justify-between items-center mb-3">
+            <span class="font-mono text-xs text-sky-400 bg-sky-950/80 border border-sky-900 px-2.5 py-1 rounded-md">DEPT-GPM</span>
+            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Growth, Product & Markets</span>
+          </div>
+          <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+            Transforms baseline space imagery matrices into scalable enterprise solutions, managing developer ecosystems and global policies.
+          </p>
+          <div class="border-t border-white/10 pt-3 text-[11px]">
+            <div class="text-slate-400"><strong class="text-white">Planning Roles:</strong> Head of Product Strategy, Sovereign Compliance & Contracts Lead.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. JOIN THE JOURNEY (Call to Collective Action & Needed Crew) ==================== -->
+  <section id="join" class="scroll-section w-full min-h-screen flex flex-col justify-center items-center px-6 py-24 text-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <span class="text-[11px] uppercase tracking-[0.25em] text-sky-400 font-bold mb-4 inline-block">Open Manifesto Call</span>
+      <h2 class="font-heritage text-3xl md:text-5xl font-medium tracking-tight text-white mb-6">
+        Build a sovereign space asset from day zero.
+      </h2>
+      <p class="text-sm text-slate-300 leading-relaxed mb-16 max-w-2xl mx-auto">
+        If you are an optical physicist tired of standard lenses, an embedded hardware engineer wanting to train multi-layer neural functions in orbit, or a geospatial researcher who wants physical laws baked directly into network layers—we want you. There are no complex legacy layers here yet. Just pure engineering vectors and a direct track to low Earth orbit.
+      </p>
+      
+      <!-- FOUNDATIONAL CREW NEEDED LIST -->
+      <div class="text-left max-w-4xl mx-auto mb-16">
+        <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-sky-400 mb-6 text-center sm:text-left">Foundational Positions Open For Application:</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Position 1 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Chief Technology Officer (CTO)</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">LEVEL 0</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Co-founding role overseeing technical interdependencies crossing all hardware and firmware segments. Directs the primary architectural engineering loops.
+            </p>
+          </div>
+
+          <!-- Position 2 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Principal Payload Architect</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">HWS-01</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Responsible for the physical design validation of the Liquid Crystal Phase Modulator masks and anisotropic metamaterial optical paths.
+            </p>
+          </div>
+
+          <!-- Position 3 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Acoustic & Vibration Dynamics Engineer</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">HWS-02</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Focuses on stress-testing and prototyping the zero-contact ultrasonic acoustic-levitation cradle to entirely shield sensors from high-frequency jitter.
+            </p>
+          </div>
+
+          <!-- Position 4 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Materials Integration Specialist</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">HWS-03</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Validates advanced solid-state substrates and atomically thin graphene grids to preserve lightweight and ultra-low-power parameters.
+            </p>
+          </div>
+
+          <!-- Position 5 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Embedded Systems & Edge Architect</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">EDG-01</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Architects spatial-spectral flight data layouts onto edge computing chips, maintaining strict power boundaries and execution timelines.
+            </p>
+          </div>
+
+          <!-- Position 6 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Edge ML Firmware Engineer</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">EDG-02</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Implements localized neural representation networks to extract and downlink compressed weights, minimizing critical thermal limits.
+            </p>
+          </div>
+
+          <!-- Position 7 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Principal Geospatial AI Scientist</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">GDA-01</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Oversees ground cloud intelligence telemetry infrastructures, spectral signature matching algorithms, and predictive reliability profiles.
+            </p>
+          </div>
+
+          <!-- Position 8 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Physics-Informed ML Engineer</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">GDA-02</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Builds graph neural network (PINN-GNN) layers with loss functions that embed radiative transfer formulas for deep sub-pixel feature tracking.
+            </p>
+          </div>
+
+          <!-- Position 9 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Cloud Infrastructure Architect</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">GDA-03</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Designs programmatic, automated domain adaptation loops that cross-reference stable earth markers to instantly equalize atmospheric drift.
+            </p>
+          </div>
+
+          <!-- Position 10 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Head of Product Strategy</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">GPM-01</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Translates core spatial-spectral datasets into enterprise product layers, configuring developer accessibility mechanics for the Sutra-Core SDK.
+            </p>
+          </div>
+
+          <!-- Position 11 -->
+          <div class="bg-slate-950/40 border border-white/5 rounded-xl p-5 backdrop-blur-sm md:col-span-2">
+            <div class="flex justify-between items-start mb-2">
+              <h4 class="text-sm font-semibold text-white">Sovereign Compliance & Contracts Lead</h4>
+              <span class="font-mono text-[9px] text-sky-400 bg-sky-950/60 border border-sky-900 px-2 py-0.5 rounded">GPM-02</span>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Manages global dual-use satellite imaging regularizations, national residency protocols, and routes high-touch institutional procurement streams.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a href="mailto:careers@vyomarka.space" class="w-full sm:w-auto bg-white hover:bg-slate-100 text-slate-950 text-xs font-bold tracking-wider uppercase px-8 py-4 rounded-full transition-all shadow-lg">
+          Apply for Foundational Crew Roles
+        </a>
+        <a href="#blueprint" class="w-full sm:w-auto border border-white/20 hover:bg-white/5 text-white text-xs font-bold tracking-wider uppercase px-8 py-4 rounded-full transition-all">
+          Read the Engineering Blueprint
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ADVANCED FOOTER (Seamless Velvet Black Anchor) ==================== -->
+  <footer class="scroll-section w-full text-slate-400 pt-24 pb-12 px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-12 mb-16">
+      
+      <!-- Left Branding Hub -->
+      <div class="col-span-2 flex flex-col justify-between">
+        <div>
+          <span class="font-heritage text-2xl font-bold tracking-tight text-white block mb-4">Vyomarka</span>
+          <p class="text-xs text-slate-400 max-w-xs leading-relaxed">
+            Sovereign high-resolution planetary data networks capturing unseen spectrum details to future-proof Earth ecosystem monitoring.
+          </p>
+        </div>
+        <p class="text-[10px] text-slate-600 mt-8 hidden md:block">© 2026 Vyomarka Space Technologies. All sovereign rights reserved.</p>
+      </div>
+
+      <!-- Links Grid 1 -->
+      <div>
+        <h5 class="text-white text-xs font-semibold uppercase tracking-wider mb-4">Space Segment</h5>
+        <ul class="space-y-2.5 text-xs text-slate-400">
+          <li><a href="#innovation" class="hover:text-white transition">LC Modulator Masks</a></li>
+          <li><a href="#innovation" class="hover:text-white transition">Acoustic Cradles</a></li>
+          <li><a href="#innovation" class="hover:text-white transition">Metamaterial Optics</a></li>
+        </ul>
+      </div>
+
+      <!-- Links Grid 2 -->
+      <div>
+        <h5 class="text-white text-xs font-semibold uppercase tracking-wider mb-4">Core Systems</h5>
+        <ul class="space-y-2.5 text-xs text-slate-400">
+          <li><a href="#software" class="hover:text-white transition">PINN-GNN Unmixing</a></li>
+          <li><a href="#software" class="hover:text-white transition">Domain Adaptation</a></li>
+          <li><a href="#software" class="hover:text-white transition">Implicit Neural Weights</a></li>
+        </ul>
+      </div>
+
+      <!-- Links Grid 3 -->
+      <div>
+        <h5 class="text-white text-xs font-semibold uppercase tracking-wider mb-4">Company</h5>
+        <ul class="space-y-2.5 text-xs text-slate-400">
+          <li><a href="#blueprint" class="hover:text-white transition">Strategic Roadmap</a></li>
+          <li><a href="#crew" class="hover:text-white transition">Department Structures</a></li>
+          <li><a href="#join" class="hover:text-white transition">Foundational Sign-Up</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Final Decorative Baseline Line -->
+    <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <span class="text-[10px] tracking-widest text-slate-500 uppercase font-medium">India builds with Vyomarka</span>
+      <div class="flex space-x-6 text-[11px] text-slate-500">
+        <a href="#" class="hover:text-white transition">Data Privacy Protocol</a>
+        <a href="#" class="hover:text-white transition">Terms of Tasking</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL ANIMATION INITIALIZATION SCRIPT -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const sections = document.querySelectorAll(".scroll-section");
+      
+      const observerOptions = {
+        root: null, // baseline viewport tracking
+        rootMargin: "-10% 0px -10% 0px", // triggers transition shortly before entering boundary lines
+        threshold: 0.12 // requires at least 12% presence to reveal cleanly
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+          } else {
+            // allows sections to organically fade out and dim down back to dark backgrounds when scrolled away
+            entry.target.classList.remove("is-visible");
+          }
+        });
+      }, observerOptions);
+
+      sections.forEach(section => {
+        observer.observe(section);
+      });
+    });
+  </script>
+
+</body>
+</html>
